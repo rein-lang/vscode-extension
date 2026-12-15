@@ -11,7 +11,7 @@ interface Name {
   name: string;
   /** The new package.json `displayName`. */
   display: string;
-  /** Did scripts/check-name.sh find both free? */
+  /** Did check-name.sh find both free? */
   free: boolean;
 }
 
@@ -29,7 +29,7 @@ export default async function rename({ repo }: Input) {
   const picked: Name = await request(`Tell the user which name in
   ${repo}/package.json is taken on the Marketplace, and by which
   extension. Suggest two free names that keep the project word. Ask the
-  user to pick one. Then run scripts/check-name.sh <name> <display> from
+  user to pick one. Then run check-name.sh <name> <display> from
   this program's folder.`);
 
   if (!picked.free) {
