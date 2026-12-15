@@ -19,7 +19,7 @@ interface Install {
  */
 export default async function check_install({ repo }: Input) {
   /** Does the Marketplace build install and start? */
-  const check: Install = await request(`Run scripts/check-install.sh
+  const check: Install = await request(`Run check-install.sh
   ${repo} from this program's folder. If it reports activation "not
   opened", open a file the extension handles in VS Code, wait ten
   seconds, and run it again.`);
