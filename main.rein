@@ -35,7 +35,7 @@ interface State {
  */
 export default async function main({ repo }: Input) {
   /** What does the extension already have? */
-  const state: State = await request(`Run scripts/read-state.sh ${repo}
+  const state: State = await request(`Run read-state.sh ${repo}
   from this program's folder. Answer from the JSON it prints.`);
 
   if (!state.manifest) {

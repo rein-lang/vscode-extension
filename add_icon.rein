@@ -33,7 +33,7 @@ export default async function add_icon({ repo }: Input) {
   }
 
   /** What is the link of the pull request with the icon? */
-  const opened: Opened = await request(`Run scripts/make-icon.sh
+  const opened: Opened = await request(`Run make-icon.sh
   ${found.svg} ${repo} from this program's folder. It writes
   images/icon.png at 256 px and images/logo.png. Set package.json
   \`icon\` to images/icon.png. Put images/logo.png centered above the

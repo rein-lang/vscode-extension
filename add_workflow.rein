@@ -16,7 +16,7 @@ interface Opened {
  */
 export default async function add_workflow({ repo }: Input) {
   /** What is the link of the pull request with the workflow? */
-  const opened: Opened = await request(`Run scripts/add-workflow.sh ${repo}
+  const opened: Opened = await request(`Run add-workflow.sh ${repo}
   from this program's folder. It writes .github/workflows/publish.yml and
   keeps .github/ out of the vsix. An older publish.yml that runs on tags
   is replaced. Open a pull request. A push that adds a
