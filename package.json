@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": "github:rein-lang/vscode-extension",
   "keywords": ["rein", "vscode", "extension", "marketplace", "release"],
-  "files": ["**/*.rein", "scripts/", "README.md", "rein.json"],
+  "files": ["**/*.rein", "**/*.sh", "README.md", "rein.json"],
   "peerDependencies": {
     "logo-creation": "*",
     "pr-handling": "*"

@@ -7,7 +7,7 @@ interface Input {
 }
 
 interface Run {
-  /** What did scripts/watch-publish.sh report? */
+  /** What did release/watch-publish.sh report? */
   result:
     | "published"
     | "not started"
@@ -22,7 +22,7 @@ interface Run {
  */
 export default async function publish({ repo }: Input) {
   /** How did the publish run end? */
-  const run: Run = await request(`Run scripts/watch-publish.sh ${repo}
+  const run: Run = await request(`Run release/watch-publish.sh ${repo}
   from this program's folder. It waits for the publish run of the
   default branch head and checks the listing.`);
 
