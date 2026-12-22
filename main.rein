@@ -33,6 +33,7 @@ interface State {
  * Ship a VS Code extension. Each run reads the repo and the Marketplace,
  * then does the first missing step. Run it again after each step.
  */
+@timeout(0)
 export default async function main({ repo }: Input) {
   /** What does the extension already have? */
   const state: State = await request(`Run read-state.sh ${repo}
